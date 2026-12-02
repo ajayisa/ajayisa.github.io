@@ -1,0 +1,1736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>九一动漫在线观看_新番连载与完结补番_国产动画与日漫资源</title>
+  <meta name="description" content="九一动漫在线观看提供新番连载表、完结补番清单、国产动画与日漫分类索引。适合追更观众按类型筛选，查看本周更新集数与社区评分。">
+  <meta name="keywords" content="新番连载表,完结动画补番,国产动画推荐,日漫资源索引,动画评分社区">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --brand-primary: #2b6c9e;
+      --brand-primary-dark: #1e4e72;
+      --brand-secondary: #e86f3a;
+      --brand-accent: #f5c542;
+      --bg-page: #f6f8fb;
+      --bg-panel: #ffffff;
+      --bg-subtle: #eef2f7;
+      --text-main: #1a2a3a;
+      --text-secondary: #4a5e72;
+      --text-muted: #7b8c9e;
+      --border-light: #dde4ed;
+      --border-medium: #c8d2df;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.03);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.06), 0 2px 4px rgba(0,0,0,0.03);
+      --shadow-lg: 0 10px 28px rgba(0,0,0,0.08);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --header-height: 60px;
+      --announce-height: 36px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+
+    html {
+      scroll-padding-top: calc(var(--header-height) + var(--announce-height) + 12px);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    ul, ol {
+      list-style: none;
+    }
+
+    /* 吸顶公告条 + 页头 */
+    .sticky-top-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-panel);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .announce-bar {
+      background: linear-gradient(90deg, var(--brand-primary-dark), var(--brand-primary));
+      color: #fff;
+      font-size: 13px;
+      padding: 0 20px;
+      height: var(--announce-height);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      letter-spacing: 0.3px;
+    }
+
+    .announce-bar .tag {
+      background: var(--brand-secondary);
+      padding: 2px 8px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .site-header {
+      height: var(--header-height);
+      display: flex;
+      align-items: center;
+      padding: 0 24px;
+      max-width: 1440px;
+      margin: 0 auto;
+      gap: 32px;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .logo-svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    .brand-text {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--brand-primary-dark);
+    }
+
+    .header-nav {
+      display: flex;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .header-nav a {
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--text-secondary);
+      transition: background 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .header-nav a:hover {
+      background: var(--bg-subtle);
+      color: var(--brand-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .search-btn {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 6px 14px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: border-color 0.2s;
+      font-family: var(--font-sans);
+    }
+
+    .search-btn:hover {
+      border-color: var(--brand-primary);
+      color: var(--brand-primary);
+    }
+
+    /* 页面容器 */
+    .page-container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 24px 24px 0;
+    }
+
+    /* 首屏 */
+    .hero {
+      background: linear-gradient(135deg, #1b3a5c 0%, #2b6c9e 60%, #3a85b8 100%);
+      border-radius: var(--radius-lg);
+      padding: 48px 48px 40px;
+      color: #fff;
+      margin-bottom: 32px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      bottom: -80px;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      opacity: 0.9;
+      max-width: 520px;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--brand-secondary);
+      color: #fff;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      font-family: var(--font-sans);
+    }
+
+    .btn-primary:hover {
+      background: #d45e2e;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.5);
+      padding: 10px 24px;
+      border-radius: 30px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      font-family: var(--font-sans);
+    }
+
+    .btn-ghost:hover {
+      border-color: #fff;
+      background: rgba(255,255,255,0.1);
+    }
+
+    .hero-visual {
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 10px;
+    }
+
+    .hero-visual .mini-card {
+      width: 100px;
+      height: 130px;
+      border-radius: var(--radius-md);
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-visual .mini-card .icon-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+    }
+
+    .hero-visual .mini-card span {
+      font-size: 11px;
+      opacity: 0.9;
+    }
+
+    /* 三栏布局 */
+    .layout-three-col {
+      display: grid;
+      grid-template-columns: 175px 1fr 250px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .col-left {
+      position: sticky;
+      top: calc(var(--header-height) + var(--announce-height) + 16px);
+    }
+
+    .col-right {
+      position: sticky;
+      top: calc(var(--header-height) + var(--announce-height) + 16px);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* 左侧频道索引 */
+    .channel-nav {
+      background: var(--bg-panel);
+      border-radius: var(--radius-md);
+      padding: 16px 0;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    .channel-nav h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      padding: 0 16px 10px;
+      font-weight: 600;
+    }
+
+    .channel-nav ul li a {
+      display: block;
+      padding: 8px 16px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      border-left: 3px solid transparent;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .channel-nav ul li a:hover,
+    .channel-nav ul li a.active {
+      background: var(--bg-subtle);
+      color: var(--brand-primary);
+      border-left-color: var(--brand-primary);
+      font-weight: 500;
+    }
+
+    /* 主内容区 */
+    .main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    /* 板块通用 */
+    .section-block {
+      background: var(--bg-panel);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .section-header h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text-main);
+      position: relative;
+      padding-left: 12px;
+    }
+
+    .section-header h2::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 4px;
+      bottom: 4px;
+      width: 4px;
+      border-radius: 2px;
+      background: var(--brand-primary);
+    }
+
+    .section-header .more-link {
+      font-size: 13px;
+      color: var(--brand-primary);
+      font-weight: 500;
+    }
+
+    .section-header .more-link:hover {
+      text-decoration: underline;
+    }
+
+    /* 领域概览 */
+    .overview-text {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    .overview-text p {
+      margin-bottom: 12px;
+    }
+
+    .overview-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 精选卡片 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 16px;
+    }
+
+    .anime-card {
+      background: var(--bg-page);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      transition: box-shadow 0.2s, transform 0.15s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .anime-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .anime-card .card-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      background: var(--bg-subtle);
+    }
+
+    .anime-card .card-body {
+      padding: 10px 12px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .anime-card .card-body h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.4;
+    }
+
+    .anime-card .type-tag {
+      display: inline-block;
+      background: var(--brand-primary);
+      color: #fff;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 3px;
+      align-self: flex-start;
+      font-weight: 500;
+    }
+
+    .anime-card .card-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .anime-card .card-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: auto;
+      padding-top: 4px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .anime-card .card-meta .score {
+      color: var(--brand-secondary);
+      font-weight: 600;
+    }
+
+    /* 最新更新列表 */
+    .update-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .update-item {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 13px;
+    }
+
+    .update-item:last-child {
+      border-bottom: none;
+    }
+
+    .update-item .update-time {
+      color: var(--text-muted);
+      font-size: 12px;
+      flex-shrink: 0;
+      width: 60px;
+    }
+
+    .update-item .update-title {
+      font-weight: 600;
+      color: var(--text-main);
+      flex-shrink: 0;
+    }
+
+    .update-item .update-title a:hover {
+      color: var(--brand-primary);
+    }
+
+    .update-item .update-summary {
+      color: var(--text-secondary);
+      font-size: 12px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* 分类入口 */
+    .category-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .category-tags a {
+      background: var(--bg-subtle);
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-light);
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .category-tags a:hover {
+      background: var(--brand-primary);
+      color: #fff;
+      border-color: var(--brand-primary);
+    }
+
+    /* 深度解析 */
+    .deep-dive h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 20px 0 10px;
+    }
+
+    .deep-dive h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .deep-dive p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+
+    .deep-dive ul {
+      margin: 10px 0 16px 20px;
+      list-style: disc;
+    }
+
+    .deep-dive ul li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 4px;
+    }
+
+    /* 体验指南 */
+    .guide-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .guide-step {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .guide-step .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--brand-primary);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .guide-step .step-content h4 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .guide-step .step-content p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* FAQ */
+    .faq-list details {
+      border-bottom: 1px solid var(--border-light);
+      padding: 12px 0;
+    }
+
+    .faq-list details:last-child {
+      border-bottom: none;
+    }
+
+    .faq-list summary {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-list summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-list summary::after {
+      content: "+";
+      font-size: 18px;
+      color: var(--text-muted);
+      font-weight: 400;
+      transition: transform 0.2s;
+    }
+
+    .faq-list details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-list details p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      padding-top: 8px;
+    }
+
+    /* 用户评论 */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+    }
+
+    .comment-item {
+      background: var(--bg-page);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      border: 1px solid var(--border-light);
+    }
+
+    .comment-item .comment-user {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .comment-item .avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--brand-primary);
+      color: #fff;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .comment-item .nickname {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .comment-item .comment-text {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* 相关资讯 */
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .news-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .news-item .news-img {
+      width: 100px;
+      height: 68px;
+      border-radius: var(--radius-sm);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--bg-subtle);
+    }
+
+    .news-item .news-body h4 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .news-item .news-body h4 a:hover {
+      color: var(--brand-primary);
+    }
+
+    .news-item .news-body .news-date {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .news-item .news-body p {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* 相关推荐标签索引 */
+    .rec-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .rec-tags a {
+      display: inline-block;
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .rec-tags a:hover {
+      background: var(--brand-primary);
+      color: #fff;
+      border-color: var(--brand-primary);
+    }
+
+    /* 热门榜单 */
+    .rank-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .rank-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 13px;
+    }
+
+    .rank-item:last-child {
+      border-bottom: none;
+    }
+
+    .rank-item .rank-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .rank-item:nth-child(1) .rank-num {
+      background: var(--brand-secondary);
+      color: #fff;
+    }
+
+    .rank-item:nth-child(2) .rank-num {
+      background: var(--brand-accent);
+      color: #1a2a3a;
+    }
+
+    .rank-item:nth-child(3) .rank-num {
+      background: var(--brand-primary);
+      color: #fff;
+    }
+
+    .rank-item .rank-title {
+      flex: 1;
+      font-weight: 500;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .rank-item .rank-heat {
+      font-size: 11px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    /* 右侧栏辅助模块 */
+    .side-panel {
+      background: var(--bg-panel);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    .side-panel h3 {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .side-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .side-list li {
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 13px;
+    }
+
+    .side-list li:last-child {
+      border-bottom: none;
+    }
+
+    .side-list li a {
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .side-list li a:hover {
+      color: var(--brand-primary);
+    }
+
+    .side-list li .side-meta {
+      font-size: 11px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    /* 页尾 */
+    .site-footer {
+      background: #1a2a3a;
+      color: #b0c0d0;
+      margin-top: 48px;
+      padding: 40px 24px 24px;
+    }
+
+    .footer-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 32px;
+    }
+
+    .footer-brand .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand .footer-logo .brand-text {
+      color: #fff;
+      font-size: 18px;
+    }
+
+    .footer-brand p {
+      font-size: 13px;
+      line-height: 1.7;
+      max-width: 240px;
+    }
+
+    .footer-col h4 {
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+      font-size: 13px;
+      color: #b0c0d0;
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      max-width: 1440px;
+      margin: 24px auto 0;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #8a9aaa;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* 搜索无结果提示 */
+    .search-empty {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    /* 响应式 */
+    @media (max-width: 1024px) {
+      .layout-three-col {
+        grid-template-columns: 1fr 240px;
+      }
+      .col-left {
+        display: none;
+      }
+      .header-nav {
+        overflow-x: auto;
+        gap: 2px;
+      }
+      .hero {
+        padding: 32px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-visual {
+        display: none;
+      }
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 740px) {
+      .page-container {
+        padding: 16px 12px 0;
+      }
+      .layout-three-col {
+        grid-template-columns: 1fr;
+      }
+      .col-right {
+        position: static;
+      }
+      .site-header {
+        padding: 0 12px;
+        gap: 12px;
+      }
+      .header-nav {
+        display: none;
+      }
+      .header-actions {
+        margin-left: auto;
+      }
+      .hero {
+        padding: 24px 20px;
+        margin-bottom: 20px;
+      }
+      .hero-content h1 {
+        font-size: 24px;
+      }
+      .hero-desc {
+        font-size: 14px;
+      }
+      .section-block {
+        padding: 16px;
+      }
+      .card-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 10px;
+      }
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .update-item {
+        flex-wrap: wrap;
+        gap: 4px 8px;
+      }
+      .update-item .update-summary {
+        white-space: normal;
+        flex-basis: 100%;
+      }
+      .comment-grid {
+        grid-template-columns: 1fr;
+      }
+      .news-item {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .news-item .news-img {
+        width: 100%;
+        height: 140px;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告条 + 页头 -->
+  <div class="sticky-top-wrap">
+    <div class="announce-bar">
+      <span class="tag">NEW</span>
+      <span>本周新增 12 部十月新番条目 · 《星海旅人》第 8 集已上线 · 完结补番清单更新至 11 月 24 日</span>
+    </div>
+    <header class="site-header">
+      <div class="logo-area">
+        <svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="#2b6c9e"/>
+          <path d="M10 22V10l12 6-12 6z" fill="#fff" opacity="0.95"/>
+          <circle cx="24" cy="8" r="3" fill="#e86f3a"/>
+        </svg>
+        <span class="brand-text">九一动漫</span>
+      </div>
+      <nav class="header-nav">
+        <a href="#channel-new">新番连载</a>
+        <a href="#channel-finish">完结补番</a>
+        <a href="#channel-guoman">国产动画</a>
+        <a href="#channel-jp">日漫资源</a>
+        <a href="#channel-rank">热门榜单</a>
+        <a href="#channel-review">深度解析</a>
+        <a href="#channel-faq">常见问题</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-btn" type="button" aria-label="搜索动画条目">🔍 搜索</button>
+      </div>
+    </header>
+  </div>
+
+  <!-- 首屏 -->
+  <div class="page-container">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>九一动漫在线观看</h1>
+        <p class="hero-desc">为你整理十月新番连载表、完结动画补番清单、国产动画与日漫分类索引。按类型、评分和更新节奏筛选，找到下一部要追的番。</p>
+        <div class="hero-actions">
+          <button class="btn-primary" type="button">查看新番连载表</button>
+          <button class="btn-ghost" type="button">浏览完结补番清单</button>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="mini-card"><div class="icon-circle"></div><span>新番</span></div>
+        <div class="mini-card"><div class="icon-circle"></div><span>补番</span></div>
+        <div class="mini-card"><div class="icon-circle"></div><span>评分</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 三栏主体 -->
+  <div class="page-container">
+    <div class="layout-three-col">
+
+      <!-- 左栏：频道索引 -->
+      <aside class="col-left">
+        <nav class="channel-nav" aria-label="频道索引">
+          <h3>频道索引</h3>
+          <ul>
+            <li><a href="#channel-new" class="active">新番连载表</a></li>
+            <li><a href="#channel-finish">完结补番清单</a></li>
+            <li><a href="#channel-guoman">国产动画推荐</a></li>
+            <li><a href="#channel-jp">日漫资源索引</a></li>
+            <li><a href="#channel-rank">热门榜单</a></li>
+            <li><a href="#channel-review">深度解析</a></li>
+            <li><a href="#channel-guide">观看指南</a></li>
+            <li><a href="#channel-faq">常见问题</a></li>
+            <li><a href="#channel-comment">用户评论</a></li>
+            <li><a href="#channel-news">相关资讯</a></li>
+            <li><a href="#channel-rec">相关推荐</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- 中栏：主内容 -->
+      <main class="main-content">
+
+        <!-- 1. 主题领域概览 -->
+        <section class="section-block" id="channel-overview">
+          <div class="section-header">
+            <h2>九一动漫在线观看 · 领域概览</h2>
+          </div>
+          <div class="overview-text">
+            <p>九一动漫在线观看所覆盖的内容方向，按播出状态可分为新番连载与完结补番两大块。新番连载以季度为单位更新，十月档目前在播的包括《星海旅人》《废土回声》《剑与花》等 12 部作品，每周更新 1 集，部分国产动画保持周更 2 集的节奏。完结补番则按年份和类型归档，适合希望一次性看完的观众。</p>
+            <p>按制作地区，国产动画近年以玄幻、科幻和日常三个方向为主，《山海奇谭》《机械之心》《小城日常》分别代表三种不同路线。日漫资源索引则按类型细分为热血、悬疑、恋爱、治愈和运动五类，每类下按评分和热度排序，方便快速定位。</p>
+            <p>当前值得关注的具体内容：《星海旅人》第 8 集刚上线，社区讨论集中在剧情转折；《废土回声》第一季完结评分稳定在 8.7；国产动画《山海奇谭》第二季确认 12 月开播。这些条目在对应频道中均有详细条目页和更新记录。</p>
+          </div>
+        </section>
+
+        <!-- 2. 精选内容推荐 -->
+        <section class="section-block" id="channel-featured">
+          <div class="section-header">
+            <h2>精选内容推荐</h2>
+            <a href="#channel-rank" class="more-link">查看榜单 →</a>
+          </div>
+          <div class="card-grid">
+            <article class="anime-card">
+              <img class="card-img" src="https://picsum.photos/seed/xinghai-lvren01/400/300" alt="星海旅人动画封面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <span class="type-tag">新番连载</span>
+                <h4>星海旅人</h4>
+                <p class="card-desc">星际公路片，第 8 集剧情反转，主角团抵达废弃空间站，配乐和分镜获社区好评。</p>
+                <div class="card-meta"><span>每周五更新</span><span class="score">8.9</span></div>
+              </div>
+            </article>
+            <article class="anime-card">
+              <img class="card-img" src="https://picsum.photos/seed/feitu-huisheng02/400/300" alt="废土回声动画封面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <span class="type-tag">完结补番</span>
+                <h4>废土回声</h4>
+                <p class="card-desc">末世生存题材，第一季 12 集已完结，双线叙事收束完整，适合一口气看完。</p>
+                <div class="card-meta"><span>全 12 集</span><span class="score">8.7</span></div>
+              </div>
+            </article>
+            <article class="anime-card">
+              <img class="card-img" src="https://picsum.photos/seed/shanhai-qitan03/400/300" alt="山海奇谭动画封面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <span class="type-tag">国产动画</span>
+                <h4>山海奇谭</h4>
+                <p class="card-desc">取材《山海经》的玄幻群像剧，第二季确认 12 月开播，第一季可补。</p>
+                <div class="card-meta"><span>全 16 集</span><span class="score">8.5</span></div>
+              </div>
+            </article>
+            <article class="anime-card">
+              <img class="card-img" src="https://picsum.photos/seed/jixie-zhixin04/400/300" alt="机械之心动画封面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <span class="type-tag">国产动画</span>
+                <h4>机械之心</h4>
+                <p class="card-desc">机甲战斗与人工智能伦理结合，打斗作画密度高，适合看重动作场面的观众。</p>
+                <div class="card-meta"><span>全 12 集</span><span class="score">8.3</span></div>
+              </div>
+            </article>
+            <article class="anime-card">
+              <img class="card-img" src="https://picsum.photos/seed/jian-yuhua05/400/300" alt="剑与花动画封面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <span class="type-tag">新番连载</span>
+                <h4>剑与花</h4>
+                <p class="card-desc">古风武侠题材，女性主角成长线清晰，第 7 集师徒对决是本周讨论焦点。</p>
+                <div class="card-meta"><span>每周三更新</span><span class="score">8.6</span></div>
+              </div>
+            </article>
+            <article class="anime-card">
+              <img class="card-img" src="https://picsum.photos/seed/xiaocheng-richang06/400/300" alt="小城日常动画封面" width="400" height="300" loading="lazy">
+              <div class="card-body">
+                <span class="type-tag">治愈日常</span>
+                <h4>小城日常</h4>
+                <p class="card-desc">南方小城背景的单元剧，每集一个生活小故事，适合通勤或睡前看。</p>
+                <div class="card-meta"><span>全 24 集</span><span class="score">9.1</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 3. 最新更新 / 热播动态 -->
+        <section class="section-block" id="channel-new">
+          <div class="section-header">
+            <h2>最新更新 · 热播动态</h2>
+            <span class="more-link">2026-11-25 更新</span>
+          </div>
+          <div class="update-list">
+            <div class="update-item">
+              <span class="update-time">今天 09:30</span>
+              <span class="update-title"><a href="#channel-featured">星海旅人</a></span>
+              <span class="update-summary">第 8 集「废弃空间站」已上线，主角团遭遇未知信号。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">今天 08:00</span>
+              <span class="update-title"><a href="#channel-featured">废土回声</a></span>
+              <span class="update-summary">第一季完结纪念访谈公开，导演谈双线叙事设计。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">昨天 21:10</span>
+              <span class="update-title"><a href="#channel-featured">剑与花</a></span>
+              <span class="update-summary">第 7 集师徒对决播出，社区评分升至 8.6。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">昨天 18:00</span>
+              <span class="update-title"><a href="#channel-guoman">山海奇谭</a></span>
+              <span class="update-summary">第二季正式定档 12 月 5 日，首支预告片发布。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">11 月 24 日</span>
+              <span class="update-title"><a href="#channel-guoman">机械之心</a></span>
+              <span class="update-summary">蓝光版附赠设定集开始预约，含未公开机甲草图。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">11 月 23 日</span>
+              <span class="update-title"><a href="#channel-featured">小城日常</a></span>
+              <span class="update-summary">第 20 集「冬至」上线，单元剧温暖收尾获好评。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">11 月 22 日</span>
+              <span class="update-title"><a href="#channel-jp">日漫资源索引</a></span>
+              <span class="update-summary">新增「运动」分类，收录 32 部作品。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">11 月 21 日</span>
+              <span class="update-title"><a href="#channel-featured">星海旅人</a></span>
+              <span class="update-summary">第 7 集播出后登上社区热搜第一。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">11 月 20 日</span>
+              <span class="update-title"><a href="#channel-review">深度解析</a></span>
+              <span class="update-summary">更新「十月新番中期观察」专题，涵盖 6 部作品。</span>
+            </div>
+            <div class="update-item">
+              <span class="update-time">11 月 19 日</span>
+              <span class="update-title"><a href="#channel-finish">完结补番清单</a></span>
+              <span class="update-summary">新增 2026 年秋季完结动画 8 部。</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. 分类入口 -->
+        <section class="section-block" id="channel-category">
+          <div class="section-header">
+            <h2>按类型浏览</h2>
+          </div>
+          <div class="category-tags">
+            <a href="#channel-featured">热血</a>
+            <a href="#channel-featured">悬疑</a>
+            <a href="#channel-featured">恋爱</a>
+            <a href="#channel-featured">治愈日常</a>
+            <a href="#channel-featured">科幻</a>
+            <a href="#channel-featured">古风武侠</a>
+            <a href="#channel-featured">运动</a>
+            <a href="#channel-featured">机甲</a>
+          </div>
+        </section>
+
+        <!-- 5. 深度解析正文 -->
+        <section class="section-block deep-dive" id="channel-review">
+          <div class="section-header">
+            <h2>深度解析 · 十月新番与补番选择</h2>
+          </div>
+          <h3>新番连载与完结补番的时间成本差异</h3>
+          <p>追新番和补完结番是两种完全不同的观看节奏。新番每周固定更新一集，适合把观看打散到日常空隙里，但需要持续跟进，一旦断档容易掉队。完结补番可以按自己的节奏连续观看，但需要一次性投入 12 到 24 集不等的时间。对于工作日较忙的观众，先看新番连载表里评分稳定、单集时长 24 分钟以内的作品，比直接开一部半年番更可控。</p>
+          <p>以十月档为例，《星海旅人》和《剑与花》都是 12 集季番，单集 24 分钟，目前更新过半，此时入坑补起来压力不大。《废土回声》已完结，12 集总时长约 5 小时，适合周末集中看完。国产动画《山海奇谭》第一季 16 集，第二季 12 月开播，现在补第一季正好衔接。</p>
+
+          <h3>国产动画与日漫资源在类型分布上的差异</h3>
+          <p>国产动画当前在玄幻、科幻和日常三个方向上的产出密度较高。玄幻类以《山海奇谭》为代表，依赖神话文本改编和群像塑造；科幻类如《机械之心》偏向机甲战斗与伦理议题；日常类如《小城日常》走单元剧路线，单集独立成篇。日漫资源索引则按热血、悬疑、恋爱、治愈、运动五类归档，分类更细，单类作品数量也更多。</p>
+          <p>选择时可以先确定自己更看重世界观设定还是角色关系。看重世界观的，国产玄幻和科幻更适合；看重角色情感线的，日漫恋爱和治愈类选择面更宽。两者并非互斥，不少观众会在新番连载表里同时关注国产和日漫条目。</p>
+
+          <h3>评分之外的三个判断维度</h3>
+          <p>社区评分只反映整体口碑，不能代替个人偏好。判断一部作品是否值得投入时间，还可以看三个具体维度：</p>
+          <ul>
+            <li><strong>更新节奏：</strong>周更作品适合追更，一次性放出全集的适合补番。更新不稳定的作品容易消磨耐心。</li>
+            <li><strong>单集信息密度：</strong>有的作品单集推进多线剧情，有的偏重氛围和日常。信息密度高的适合专注观看，密度低的适合边做事边看。</li>
+            <li><strong>结局完成度：</strong>完结补番清单里标注「完整收束」的作品，比标注「留白待续」的作品更适合不想等第二季的观众。</li>
+          </ul>
+          <p>把这三个维度和评分放在一起看，比只看分数更接近自己的实际体验。例如《小城日常》评分 9.1 但单集信息密度低，适合放松场景；《废土回声》评分 8.7 但叙事完整，适合周末集中补完。</p>
+
+          <h3>十月档中段观察：几部作品的走向</h3>
+          <p>十月新番更新过半，几部作品的走向已经比较清晰。《星海旅人》第 7 集到第 8 集完成了主线转折，从公路片转向悬疑线，社区讨论热度明显上升。《剑与花》第 7 集师徒对决是开播以来动作场面最密集的一集，评分从 8.4 升到 8.6。《机械之心》在中段加入人工智能伦理讨论后，讨论区出现两极评价，但作画质量保持稳定。国产动画方面，《山海奇谭》第二季定档消息带动第一季回看量上升。</p>
+        </section>
+
+        <!-- 6. 体验指南 / 消费路径 -->
+        <section class="section-block" id="channel-guide">
+          <div class="section-header">
+            <h2>观看指南 · 从哪部开始</h2>
+          </div>
+          <div class="guide-steps">
+            <div class="guide-step">
+              <div class="step-num">1</div>
+              <div class="step-content">
+                <h4>先确定观看场景</h4>
+                <p>通勤或碎片时间优先选单集 24 分钟以内的周更新番，如《星海旅人》《剑与花》。周末整块时间可以选完结补番，如《废土回声》全 12 集。</p>
+              </div>
+            </div>
+            <div class="guide-step">
+              <div class="step-num">2</div>
+              <div class="step-content">
+                <h4>按类型缩小范围</h4>
+                <p>喜欢强剧情和反转的，从悬疑类入手；想放松的，从治愈日常类入手；看重动作场面的，优先机甲和古风武侠。</p>
+              </div>
+            </div>
+            <div class="guide-step">
+              <div class="step-num">3</div>
+              <div class="step-content">
+                <h4>用评分和评论交叉验证</h4>
+                <p>评分在 8.5 以上的作品整体口碑较稳，再翻几条用户评论确认具体优缺点，比如节奏快慢、作画是否稳定。</p>
+              </div>
+            </div>
+            <div class="guide-step">
+              <div class="step-num">4</div>
+              <div class="step-content">
+                <h4>比较同类条目</h4>
+                <p>同为古风武侠，《剑与花》偏成长线，《山海奇谭》偏群像和世界观。先看两部的条目介绍，再决定先追哪部。</p>
+              </div>
+            </div>
+            <div class="guide-step">
+              <div class="step-num">5</div>
+              <div class="step-content">
+                <h4>决定追更还是补完</h4>
+                <p>当前更新过半的新番可以直接入坑，完结作品按总集数估算时间。补番清单里标注「完整收束」的优先考虑。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <section class="section-block" id="channel-faq">
+          <div class="section-header">
+            <h2>常见问题</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>新番连载一般多久更新一次？</summary>
+              <p>大部分新番每周更新 1 集，固定在工作日或周末的某个时段。国产动画有部分作品保持周更 2 集。具体更新时间以条目页标注为准，遇到节假日可能顺延。</p>
+            </details>
+            <details>
+              <summary>《星海旅人》和《废土回声》有什么区别？</summary>
+              <p>《星海旅人》是周更新番，星际公路题材，当前更新到第 8 集，偏悬疑和角色冒险。《废土回声》是已完结作品，末世生存题材，全 12 集，偏双线叙事和世界观收束。前者适合追更，后者适合一次性看完。</p>
+            </details>
+            <details>
+              <summary>第一次接触动画，从哪部开始看比较好？</summary>
+              <p>可以从单元剧或日常题材入手，《小城日常》每集独立成篇，不需要连续记忆剧情，适合作为入门。喜欢强剧情的可以从《废土回声》开始，12 集篇幅适中。</p>
+            </details>
+            <details>
+              <summary>国产动画和日漫在类型上怎么区分？</summary>
+              <p>国产动画当前以玄幻、科幻、日常三个方向为主，玄幻类多取材神话文本，科幻类偏机甲和伦理议题。日漫资源索引按热血、悬疑、恋爱、治愈、运动五类归档，分类更细。选择时按自己偏好的题材方向走即可。</p>
+            </details>
+            <details>
+              <summary>动画的评分标准通常看哪几个维度？</summary>
+              <p>社区评分综合了剧情完成度、作画稳定性、配乐和角色塑造几个方面。单看总分容易忽略具体差异，可以结合用户评论里提到的具体优缺点来判断，比如节奏快慢、结局是否完整。</p>
+            </details>
+            <details>
+              <summary>完结补番清单里的「完整收束」是什么意思？</summary>
+              <p>指作品在当季内完成了主线故事的收尾，不需要等续作才能看到结局。标注「留白待续」的作品则留有续作空间，适合愿意等后续的观众。</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8. 用户评论 -->
+        <section class="section-block" id="channel-comment">
+          <div class="section-header">
+            <h2>用户评论</h2>
+            <span class="more-link">共 16 条</span>
+          </div>
+          <div class="comment-grid">
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">星</span><span class="nickname">星尘漫游者</span></div>
+              <div class="comment-text">《星海旅人》第 8 集那个信号反转确实没想到，前面铺的伏笔收回来了。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">废</span><span class="nickname">废土拾荒人</span></div>
+              <div class="comment-text">《废土回声》一口气看完的，双线到最后合得挺自然，没有硬凑的感觉。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">剑</span><span class="nickname">剑客阿七</span></div>
+              <div class="comment-text">《剑与花》第 7 集打戏密度很高，师徒对决那段分镜很稳。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">山</span><span class="nickname">山海旧梦</span></div>
+              <div class="comment-text">《山海奇谭》第一季群像做得不错，第二季 12 月开播前打算再刷一遍。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">机</span><span class="nickname">机械师老K</span></div>
+              <div class="comment-text">《机械之心》机甲设计很细，但中段伦理讨论有点拖，作画倒是没掉。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">小</span><span class="nickname">小城居民</span></div>
+              <div class="comment-text">《小城日常》每集一个故事，睡前看一集刚好，不费脑子。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">追</span><span class="nickname">追番不睡觉</span></div>
+              <div class="comment-text">十月新番整体质量比上季高，星海和剑与花都在追，就是更新太慢。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">补</span><span class="nickname">补番进行时</span></div>
+              <div class="comment-text">完结补番清单挺全的，按类型分好了，找起来省事。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">日</span><span class="nickname">日漫老观众</span></div>
+              <div class="comment-text">运动类目新增的 32 部里有些老番，重新翻出来看依然好看。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">评</span><span class="nickname">评分看客</span></div>
+              <div class="comment-text">我觉得评分只能参考，机械之心 8.3 其实个人觉得可以再高点。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">悬</span><span class="nickname">悬疑爱好者</span></div>
+              <div class="comment-text">悬疑类今年十月能打的不多，星海旅人后半段算一个。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">周</span><span class="nickname">周末补完党</span></div>
+              <div class="comment-text">废土回声周末两天补完，节奏刚好，不拖沓。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">国</span><span class="nickname">国创观察员</span></div>
+              <div class="comment-text">国产动画今年科幻题材多了起来，机械之心和山海奇谭方向不同，都值得看。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">通</span><span class="nickname">通勤看一集</span></div>
+              <div class="comment-text">每天地铁上看一集剑与花，24 分钟刚好到站。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">治</span><span class="nickname">治愈系收藏家</span></div>
+              <div class="comment-text">小城日常第 20 集冬至那集拍得很舒服，单元剧的好处就是随时能捡起来。</div>
+            </div>
+            <div class="comment-item">
+              <div class="comment-user"><span class="avatar">新</span><span class="nickname">新番巡逻兵</span></div>
+              <div class="comment-text">希望更新表能加上具体时间点，现在只有日期，等起来有点盲。</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. 相关资讯 -->
+        <section class="section-block" id="channel-news">
+          <div class="section-header">
+            <h2>相关资讯</h2>
+          </div>
+          <div class="news-list">
+            <div class="news-item">
+              <img class="news-img" src="https://picsum.photos/seed/xinghai-news01/600/400" alt="星海旅人第8集剧情讨论配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <div class="news-date">2026-11-25</div>
+                <h4><a href="#channel-featured">星海旅人第 8 集上线，主线转向悬疑线</a></h4>
+                <p>废弃空间站信号反转成为社区讨论焦点，单集评分升至 8.9。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <img class="news-img" src="https://picsum.photos/seed/shanhai-news02/600/400" alt="山海奇谭第二季定档预告配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <div class="news-date">2026-11-24</div>
+                <h4><a href="#channel-guoman">山海奇谭第二季定档 12 月 5 日</a></h4>
+                <p>首支预告片公开，第一季回看量当日上升明显。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <img class="news-img" src="https://picsum.photos/seed/feitu-news03/600/400" alt="废土回声完结纪念访谈配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <div class="news-date">2026-11-23</div>
+                <h4><a href="#channel-featured">废土回声完结访谈：双线叙事如何收束</a></h4>
+                <p>导演谈第一季 12 集的剧情结构设计，回应观众关于结局的提问。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <img class="news-img" src="https://picsum.photos/seed/jixie-news04/600/400" alt="机械之心蓝光设定集配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <div class="news-date">2026-11-22</div>
+                <h4><a href="#channel-guoman">机械之心蓝光版附赠设定集开始预约</a></h4>
+                <p>含未公开机甲草图 40 页，预约通道开放至 12 月 10 日。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <img class="news-img" src="https://picsum.photos/seed/richang-news05/600/400" alt="小城日常第20集冬至场景配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <div class="news-date">2026-11-21</div>
+                <h4><a href="#channel-featured">小城日常第 20 集「冬至」获单元剧最高分</a></h4>
+                <p>该集单集评分 9.3，为全剧目前最高，社区讨论集中在生活细节还原。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <img class="news-img" src="https://picsum.photos/seed/riman-news06/600/400" alt="日漫资源索引运动分类配图" width="600" height="400" loading="lazy">
+              <div class="news-body">
+                <div class="news-date">2026-11-20</div>
+                <h4><a href="#channel-jp">日漫资源索引新增运动分类，收录 32 部作品</a></h4>
+                <p>涵盖篮球、排球、跑步等题材，按评分从高到低排序。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10. 相关推荐 -->
+        <section class="section-block" id="channel-rec">
+          <div class="section-header">
+            <h2>相关推荐</h2>
+          </div>
+          <div class="rec-tags">
+            <a href="#channel-featured">星际公路题材</a>
+            <a href="#channel-featured">末世生存动画</a>
+            <a href="#channel-guoman">神话改编国产动画</a>
+            <a href="#channel-guoman">机甲战斗番</a>
+            <a href="#channel-featured">单元剧治愈日常</a>
+            <a href="#channel-featured">古风武侠成长线</a>
+            <a href="#channel-jp">运动类日漫索引</a>
+            <a href="#channel-finish">2026 秋季完结补番</a>
+          </div>
+        </section>
+
+        <!-- 11. 补充板块：热门榜单 -->
+        <section class="section-block" id="channel-rank">
+          <div class="section-header">
+            <h2>热门榜单 · 本周动画热度</h2>
+            <span class="more-link">2026-11-25 更新</span>
+          </div>
+          <div class="rank-list">
+            <div class="rank-item">
+              <span class="rank-num">1</span>
+              <span class="rank-title"><a href="#channel-featured">星海旅人</a></span>
+              <span class="rank-heat">热度 9821</span>
+            </div>
+            <div class="rank-item">
+              <span class="rank-num">2</span>
+              <span class="rank-title"><a href="#channel-featured">剑与花</a></span>
+              <span class="rank-heat">热度 8745</span>
+            </div>
+            <div class="rank-item">
+              <span class="rank-num">3</span>
+              <span class="rank-title"><a href="#channel-featured">小城日常</a></span>
+              <span class="rank-heat">热度 8320</span>
+            </div>
+            <div class="rank-item">
+              <span class="rank-num">4</span>
+              <span class="rank-title"><a href="#channel-guoman">山海奇谭</a></span>
+              <span class="rank-heat">热度 7910</span>
+            </div>
+            <div class="rank-item">
+              <span class="rank-num">5</span>
+              <span class="rank-title"><a href="#channel-featured">废土回声</a></span>
+              <span class="rank-heat">热度 7533</span>
+            </div>
+            <div class="rank-item">
+              <span class="rank-num">6</span>
+              <span class="rank-title"><a href="#channel-guoman">机械之心</a></span>
+              <span class="rank-heat">热度 7012</span>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- 右栏：辅助栏 -->
+      <aside class="col-right">
+        <div class="side-panel">
+          <h3>今日更新速览</h3>
+          <ul class="side-list">
+            <li><a href="#channel-new"><span>星海旅人 第 8 集</span><span class="side-meta">09:30</span></a></li>
+            <li><a href="#channel-new"><span>废土回声 完结访谈</span><span class="side-meta">08:00</span></a></li>
+            <li><a href="#channel-new"><span>剑与花 第 7 集</span><span class="side-meta">昨天</span></a></li>
+            <li><a href="#channel-new"><span>山海奇谭 定档预告</span><span class="side-meta">昨天</span></a></li>
+            <li><a href="#channel-new"><span>机械之心 设定集</span><span class="side-meta">11-24</span></a></li>
+          </ul>
+        </div>
+        <div class="side-panel">
+          <h3>补番清单速查</h3>
+          <ul class="side-list">
+            <li><a href="#channel-finish"><span>废土回声 全 12 集</span><span class="side-meta">8.7</span></a></li>
+            <li><a href="#channel-finish"><span>小城日常 全 24 集</span><span class="side-meta">9.1</span></a></li>
+            <li><a href="#channel-finish"><span>山海奇谭 全 16 集</span><span class="side-meta">8.5</span></a></li>
+            <li><a href="#channel-finish"><span>机械之心 全 12 集</span><span class="side-meta">8.3</span></a></li>
+          </ul>
+        </div>
+        <div class="side-panel">
+          <h3>分类快捷入口</h3>
+          <ul class="side-list">
+            <li><a href="#channel-featured"><span>热血</span><span class="side-meta">28 部</span></a></li>
+            <li><a href="#channel-featured"><span>悬疑</span><span class="side-meta">19 部</span></a></li>
+            <li><a href="#channel-featured"><span>恋爱</span><span class="side-meta">24 部</span></a></li>
+            <li><a href="#channel-featured"><span>治愈日常</span><span class="side-meta">16 部</span></a></li>
+            <li><a href="#channel-featured"><span>科幻</span><span class="side-meta">13 部</span></a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- 页尾 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="#2b6c9e"/>
+            <path d="M10 22V10l12 6-12 6z" fill="#fff" opacity="0.95"/>
+            <circle cx="24" cy="8" r="3" fill="#e86f3a"/>
+          </svg>
+          <span class="brand-text">九一动漫</span>
+        </div>
+        <p>整理新番连载表、完结补番清单与国产动画、日漫资源索引，按类型和更新节奏找到下一部要看的作品。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#channel-new">新番连载表</a></li>
+          <li><a href="#channel-finish">完结补番清单</a></li>
+          <li><a href="#channel-guoman">国产动画推荐</a></li>
+          <li><a href="#channel-jp">日漫资源索引</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>发现与参考</h4>
+        <ul>
+          <li><a href="#channel-rank">热门榜单</a></li>
+          <li><a href="#channel-review">深度解析</a></li>
+          <li><a href="#channel-guide">观看指南</a></li>
+          <li><a href="#channel-faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#channel-comment">用户评论</a></li>
+          <li><a href="#channel-news">相关资讯</a></li>
+          <li><a href="#channel-rec">相关推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一动漫在线观看 · 内容索引与社区讨论平台</span>
+      <span>评分与热度为社区示例数据 · 更新时间为 2026-11-25</span>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // 搜索按钮交互：对当前可见内容做本地查找
+      var searchBtn = document.querySelector('.search-btn');
+      if (searchBtn) {
+        searchBtn.addEventListener('click', function() {
+          var keyword = prompt('输入要查找的动画名称或类型：');
+          if (keyword === null || keyword.trim() === '') return;
+          var query = keyword.trim().toLowerCase();
+          var allCards = document.querySelectorAll('.anime-card, .update-item, .news-item, .rank-item, .rec-tags a, .side-list li');
+          var visibleCount = 0;
+          allCards.forEach(function(el) {
+            var text = el.textContent.toLowerCase();
+            if (text.indexOf(query) !== -1) {
+              el.style.display = '';
+              visibleCount++;
+            } else {
+              el.style.display = 'none';
+            }
+          });
+          if (visibleCount === 0) {
+            alert('未找到与「' + keyword + '」相关的内容，请尝试其他关键词。');
+            // 恢复显示
+            allCards.forEach(function(el) { el.style.display = ''; });
+          }
+        });
+      }
+
+      // 频道导航点击高亮
+      var channelLinks = document.querySelectorAll('.channel-nav ul li a');
+      channelLinks.forEach(function(link) {
+        link.addEventListener('click', function() {
+          channelLinks.forEach(function(l) { l.classList.remove('active'); });
+          link.classList.add('active');
+        });
+      });
+    })();
+  </script>
+
+</body>
+                                            </html>
